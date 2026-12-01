@@ -1242,5 +1242,33 @@
       "current_ratio": null,
       "asset_turnover": 0.4020813010560497
     }
+  },
+  {
+    "year": 2026,
+    "period": "quarterly-q3",
+    "report_name": "3분기보고서",
+    "rcept_no": "20261116001482",
+    "rcept_dt": "20261116",
+    "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001482",
+    "source": "OpenDART",
+    "major": {
+      "total_assets": 791841881000000.0,
+      "cash_and_equivalents": 90800375000000.0,
+      "total_equity": 4403893000000.0,
+      "total_liabilities": 177730304000000.0,
+      "operating_income": 107440482000000.0,
+      "revenue": 195253209000000.0,
+      "operating_cash_flow": 243942116000000.0
+    },
+    "ratios": {
+      "operating_margin": 0.5502623109257068,
+      "net_margin": null,
+      "roe": null,
+      "roa": null,
+      "debt_ratio": 40.357543655125134,
+      "equity_ratio": 0.005561581302618673,
+      "current_ratio": null,
+      "asset_turnover": 0.24658105827064736
+    }
   }
 ]
